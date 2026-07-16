@@ -58,3 +58,33 @@ optional message body line ...
 optional message footer
 "
 ```
+
+## Link local repo to GitHub repo
+
+```git
+git remote add origin <<MY_REPO_URL>>
+```
+
+## Check current remote repo
+
+```git
+git remote -v
+```
+
+## Push updates to GitHub repo
+
+```git
+// First time only
+git push -u origin main
+
+// After that
+git push
+```
+
+## THE ORDER OF ONLINE UPDATES
+
+```git
+git add .
+git commit -m "MY MESSAGE"
+git push
+```
